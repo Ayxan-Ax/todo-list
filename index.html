@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app" class="app">
+
+    <h1>ToDo List</h1>
+
+    <!-- 1. ƏLAVƏ ETMƏ HİSSƏSİ (ADD) -->
+    <form id="add_form" class="form-group">
+        <input
+            type="text"
+            id="input_value"
+            placeholder="Add a todo"
+        >
+        <button type="submit" id="add_button">Add</button>
+    </form>
+
+    <!-- 2. AXTARIŞ HİSSƏSİ (SEARCH) -->
+    <form id="search_form" class="form-group">
+        <input 
+            type="text" 
+            id="search_value" 
+            placeholder="Search todo..."
+        >
+        <button type="submit" id="search_button">Search</button>
+    </form>
+
+    <!-- 3. TƏMİZLƏMƏ VƏ SİYAHI HİSSƏSİ -->
+    <div class="todo-items">
+        <button id="clear_button">Clear All</button>
+        <ul id="todo_list"></ul>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
